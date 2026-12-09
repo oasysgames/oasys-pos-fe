@@ -1,6 +1,7 @@
 {
   "name": "oasys-pos-fe",
   "compatibility_date": "2026-12-07",
+  "routes": [{ "pattern": "tools-fe.oasys.games", "custom_domain": true }],
   // Static assets only (no Worker script). Output of `yarn build:static` (next build && next export).
   "assets": {
     "directory": "./out",
